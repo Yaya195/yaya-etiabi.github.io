@@ -53,6 +53,12 @@ for (const route of urls) {
         check(/Research experience/.test(markup) && /Education/.test(markup), 'CV is missing academic experience or education');
         check(/UQAM/.test(markup) && /ISEP/.test(markup) && /UM6P/.test(markup), 'CV is missing verified research institutions');
         check(/Earlier engineering experience/.test(markup), 'CV is missing earlier technical roles');
+        check(/Teaching and mentoring/.test(markup), 'CV is missing teaching and mentoring');
+        check(/Research supervision and academic service/.test(markup), 'CV is missing supervision and academic service');
+        check(/Scientific community roles/.test(markup), 'CV is missing community roles');
+        check(/Selected recognition/.test(markup), 'CV is missing recognition');
+        check(/Moulay Ismail University/.test(markup), 'CV is missing earlier education');
+        check(/2015/.test(markup) && /2026/.test(markup), 'CV is missing documented date coverage');
       }
       if (route === '/about/') {
         check(schema['@type'] === 'ProfilePage', 'Missing ProfilePage on About');
