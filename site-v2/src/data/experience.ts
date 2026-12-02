@@ -25,7 +25,6 @@ export const researchExperience = [
       'Evaluated localization accuracy, cross-environment transfer, and communication requirements on real-world datasets.',
     ],
   },
-
   {
     role: 'Visiting Researcher',
     institution: 'ISEP, LISITE Laboratory',
@@ -35,7 +34,8 @@ export const researchExperience = [
     highlights: [
       'Conducted federated meta-learning experiments on indoor-localization adaptation to new buildings with limited calibration measurements.',
     ],
-  },] as const;
+  },
+] as const;
 
 export const earlierExperience = [
   {
@@ -131,7 +131,7 @@ export const academicContributions = [
 
 export const selectedRecognition = [
   {
-    recognition: 'First Prize, Quandela Track',
+    recognition: 'First Prize (team), Quandela Track',
     event: 'Mil’HaQ Fest Quantum Machine Learning Challenge, Mila',
     year: '2025',
   },
@@ -149,5 +149,26 @@ export const selectedRecognition = [
     recognition: 'Three Minute Thesis (3MT) Finalist',
     event: 'IEEE ICC',
     year: '2023',
+  },
+] as const;
+
+export const communityRoles = [
+  {
+    role: 'Co-Founder and Vice President',
+    organization: 'International Network of Burkinabè Researchers (INBR)',
+    period: '2025',
+    detail: 'Supported scientific exchange between researchers in Burkina Faso and abroad.',
+  },
+  {
+    role: 'Co-Founder and Director of Scientific and Thematic Content',
+    organization: 'L’AURA',
+    period: '2026',
+    detail: 'Contributed to scientific programming and knowledge-sharing activities.',
+  },
+  {
+    role: 'Impact & Research Analytics Lead',
+    organization: 'Share Funding Opportunities (SFO Network)',
+    period: '2024',
+    detail: 'Analyzed scholarship opportunities and program outcomes, and developed the network’s website.',
   },
 ] as const;
