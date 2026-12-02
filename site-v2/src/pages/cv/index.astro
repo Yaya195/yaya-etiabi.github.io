@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { withBase } from '../../lib/site';
-import { researchExperience, earlierExperience, education } from '../../data/experience';
+import { researchExperience, earlierExperience, education, teachingExperience, academicContributions, communityRoles, selectedRecognition } from '../../data/experience';
 ---
 <BaseLayout
   title="Curriculum Vitae"
@@ -12,12 +12,16 @@ import { researchExperience, earlierExperience, education } from '../../data/exp
       <div class="eyebrow">Academic background</div>
       <h1>Curriculum Vitae</h1>
       <p class="lead">
-        Research experience, education, and earlier engineering roles. Selected technical
-        contributions and papers are documented in the Projects and Publications sections.
+        Academic and professional appointments, education, teaching, mentoring, and scientific service.
+        Research projects and publications are documented separately on this website.
       </p>
       <nav class="cv-jump-links" aria-label="Sections on this page">
         <a href="#research-experience">Research experience</a>
         <a href="#education">Education</a>
+        <a href="#teaching-mentoring">Teaching &amp; mentoring</a>
+        <a href="#academic-service">Academic service</a>
+        <a href="#community">Community roles</a>
+        <a href="#recognition">Recognition</a>
         <a href="#earlier-experience">Earlier experience</a>
       </nav>
     </div>
@@ -52,6 +56,59 @@ import { researchExperience, earlierExperience, education } from '../../data/exp
         ))}
       </div>
     </section>
+
+    <section id="teaching-mentoring" class="cv-section">
+      <h2>Teaching and mentoring</h2>
+      <div class="cv-record-list">
+        {teachingExperience.map(item => (
+          <article class="cv-record">
+            <h3>{item.activity}</h3>
+            <p class="cv-institution">{item.institution}</p>
+            <p>{item.detail}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="academic-service" class="cv-section">
+      <h2>Research supervision and academic service</h2>
+      <div class="cv-record-list">
+        {academicContributions.map(item => (
+          <article class="cv-record">
+            <h3>{item.activity}</h3>
+            <p class="cv-institution">{item.context}</p>
+            <p>{item.detail}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="community" class="cv-section">
+      <h2>Scientific community roles</h2>
+      <div class="cv-record-list">
+        {communityRoles.map(item => (
+          <article class="cv-record">
+            <p class="timeline-date">{item.period}</p>
+            <h3>{item.role}</h3>
+            <p class="cv-institution">{item.organization}</p>
+            <p>{item.detail}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section id="recognition" class="cv-section">
+      <h2>Selected recognition</h2>
+      <ul class="cv-recognition-list">
+        {selectedRecognition.map(item => (
+          <li>
+            <span class="timeline-date">{item.year}</span>
+            <div><strong>{item.recognition}</strong><span class="cv-recognition-context"> · {item.event}</span></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
     <section id="earlier-experience" class="cv-section">
       <h2>Earlier engineering experience</h2>
       <div class="timeline cv-timeline">
@@ -67,10 +124,11 @@ import { researchExperience, earlierExperience, education } from '../../data/exp
       </div>
     </section>
     <section class="cv-related" aria-label="Additional academic activities">
-      <h2>Research outputs and academic activities</h2>
-      <p>Explore my <a href={withBase('/projects/')}>research projects</a>,
-        <a href={withBase('/publications/')}>publications</a>, and
-        <a href={withBase('/teaching-outreach/')}>teaching, mentoring, and academic service</a>.
+      <h2>Research outputs and presentations</h2>
+      <p>See <a href={withBase('/projects/')}>research projects</a>,
+        <a href={withBase('/publications/')}>publications and preprints</a>,
+        <a href={withBase('/talks/')}>talks and presentations</a>, and
+        <a href={withBase('/teaching-outreach/')}>teaching and outreach activities</a>.
       </p>
     </section>
   </div>
