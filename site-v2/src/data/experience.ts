@@ -153,18 +153,19 @@ export const selectedRecognition = [
 ] as const;
 
 export const communityRoles = [
+{
+    role: 'Co-Founder and Director of Scientific and Thematic Content',
+    organization: 'L’AURA',
+    period: '2026',
+    detail: 'Contributed to scientific programming and knowledge-sharing activities.',
+  },
   {
     role: 'Co-Founder and Vice President',
     organization: 'International Network of Burkinabè Researchers (INBR)',
     period: '2025',
     detail: 'Supported scientific exchange between researchers in Burkina Faso and abroad.',
   },
-  {
-    role: 'Co-Founder and Director of Scientific and Thematic Content',
-    organization: 'L’AURA',
-    period: '2026',
-    detail: 'Contributed to scientific programming and knowledge-sharing activities.',
-  },
+
   {
     role: 'Impact & Research Analytics Lead',
     organization: 'Share Funding Opportunities (SFO Network)',
