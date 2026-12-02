@@ -243,3 +243,24 @@ p { margin: 0 0 16px; }
   .cv-timeline { padding-left: 21px; }
   .cv-timeline .timeline-item:before { left: -27px; }
 }
+
+
+/* Additional academic CV sections: discreet dividers and consistent metadata. */
+.cv-record-list { max-width: 850px; }
+.cv-record { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.cv-record:first-child { padding-top: 0; }
+.cv-record:last-child { border-bottom: 0; }
+.cv-record h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.cv-record p { margin: 0 0 7px; line-height: 1.65; }
+.cv-record p:last-child { margin-bottom: 0; }
+.cv-record .cv-institution { color: var(--deep); }
+.cv-record .timeline-date { margin-bottom: 6px; }
+.cv-recognition-list { list-style: none; padding: 0; margin: 8px 0 0; max-width: 850px; }
+.cv-recognition-list li { display: flex; align-items: baseline; gap: 22px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.cv-recognition-list li:last-child { border-bottom: 0; }
+.cv-recognition-list .timeline-date { min-width: 42px; }
+.cv-recognition-context { color: var(--muted); }
+@media (max-width: 480px) {
+  .cv-recognition-list li { gap: 12px; }
+  .cv-recognition-context { display: inline; }
+}
