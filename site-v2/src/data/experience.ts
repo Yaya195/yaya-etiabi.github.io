@@ -153,7 +153,7 @@ export const selectedRecognition = [
 ] as const;
 
 export const communityRoles = [
-{
+  {
     role: 'Co-Founder and Director of Scientific and Thematic Content',
     organization: 'L’AURA',
     period: '2026',
@@ -165,7 +165,6 @@ export const communityRoles = [
     period: '2025',
     detail: 'Supported scientific exchange between researchers in Burkina Faso and abroad.',
   },
-
   {
     role: 'Impact & Research Analytics Lead',
     organization: 'Share Funding Opportunities (SFO Network)',
